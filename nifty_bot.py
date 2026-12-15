@@ -12,7 +12,7 @@ STATE_FILE = "nifty_state.json"
 
 def send_tg(msg):
     if TOKEN and CHAT_ID:
-        url = "https://" + "api.telegram.org" + "/bot" + TOKEN + "/sendMessage"
+        url = f"https://telegram.org{TOKEN}/sendMessage"
         requests.post(url, data={"chat_id": CHAT_ID, "text": msg}, timeout=10)
 
 def load_state():
