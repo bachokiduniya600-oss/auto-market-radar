@@ -205,6 +205,5 @@ def run_gold():
         save_state(state)
 
 if __name__ == "__main__":
-    send_tg("🔔 टेस्ट सफल! आपका Auto Market Radar Bot (@goldniftybot) 100% काम कर रहा है।")
     run_gold()
 
