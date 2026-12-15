@@ -12,7 +12,7 @@ STATE_FILE = "gold_state.json"
 
 def send_tg(msg):
     if TOKEN and CHAT_ID:
-                url = "https://" + "api.telegram.org" + "/bot" + TOKEN + "/sendMessage"
+        url = f"https://telegram.org{TOKEN}/sendMessage"
         requests.post(url, data={"chat_id": CHAT_ID, "text": msg}, timeout=10)
 
 def load_state():
@@ -203,7 +203,7 @@ def run_gold():
         state["audit_done"] = True
         save_state(state)
 
-   if __name__ == "__main__":
+if __name__ == "__main__":
     send_tg("🔔 टेस्ट सफल! आपका Auto Market Radar Bot (@goldniftybot) 100% काम कर रहा है।")
     run_gold()
 
