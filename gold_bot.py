@@ -39,7 +39,7 @@ def run_gold():
     today_str = now.strftime("%Y-%m-%d")
     hr_min = now.hour * 100 + now.minute
 
-    if now.weekday() >= 5 or not (915 <= hr_min <= 2315):
+    if now.weekday() >= 5 or not (915 <= hr_min <= 2355):
         return
 
     state = load_state()
