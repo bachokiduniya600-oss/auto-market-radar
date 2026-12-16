@@ -39,7 +39,7 @@ def run_nifty():
     today_str = now.strftime("%Y-%m-%d")
     hr_min = now.hour * 100 + now.minute
 
-    if now.weekday() >= 5 or not (920 <= hr_min <= 1535):
+    if now.weekday() >= 5 or not (920 <= hr_min <= 1600):
         return
 
     state = load_state()
