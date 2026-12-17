@@ -1,18 +1,13 @@
 {
-  "date": "2026-12-16",
-  "active_trade": null,
-  "trades": [
-    {
-      "time": "12:21 PM",
-      "dir": "BUY PUT",
-      "entry": 25694.7,
-      "sl": 25729.7,
-      "target": 25634.7,
-      "matched_formulas": "✅ 1. 20-EMA के नीचे मज़बूत क्लोज़\n✅ 2. Opening Range (9:45) Low ब्रेक\n✅ 3. आज का Day Low टूटा\n✅ 4. कल का Low (PDL) टूटा\n✅ 6. RSI कमज़ोर (42-)",
-      "exit_time": "01:16 PM",
-      "status": "SL_HIT",
-      "pts": -35
-    }
-  ],
-  "audit_done": true
+  "date": "2026-12-17",
+  "active_trade": {
+    "time": "09:58 AM",
+    "dir": "BUY PUT",
+    "entry": 25469.5,
+    "sl": 25504.5,
+    "target": 25409.5,
+    "matched_formulas": "✅ 1. 20-EMA के नीचे मज़बूत क्लोज़\n✅ 2. Opening Range (9:45) Low ब्रेक\n✅ 3. आज का Day Low टूटा\n✅ 4. कल का Low (PDL) टूटा\n✅ 6. RSI कमज़ोर (42-)"
+  },
+  "trades": [],
+  "audit_done": false
 }
