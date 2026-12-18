@@ -1,18 +1,6 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "active_trade": null,
-  "trades": [
-    {
-      "time": "09:58 AM",
-      "dir": "BUY PUT",
-      "entry": 25469.5,
-      "sl": 25504.5,
-      "target": 25409.5,
-      "matched_formulas": "✅ 1. 20-EMA के नीचे मज़बूत क्लोज़\n✅ 2. Opening Range (9:45) Low ब्रेक\n✅ 3. आज का Day Low टूटा\n✅ 4. कल का Low (PDL) टूटा\n✅ 6. RSI कमज़ोर (42-)",
-      "exit_time": "10:47 AM",
-      "status": "SL_HIT",
-      "pts": -35
-    }
-  ],
+  "trades": [],
   "audit_done": true
 }
