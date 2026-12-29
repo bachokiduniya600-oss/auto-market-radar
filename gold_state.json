@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-28",
-  "active_trade": null,
+  "date": "2026-12-29",
+  "active_trade": {
+    "time": "09:04 PM",
+    "dir": "SELL",
+    "entry": 3576.1,
+    "sl": 3596.65,
+    "target": 3541.85,
+    "matched_formulas": "✅ 1. VWAP + 20-EMA के नीचे\n✅ 2. 1-Hour Low ब्रेकआउट\n✅ 3. Volume विस्फोट (1.5x+)\n✅ 5. मज़बूत बॉडी कैंडल (60%+)\n✅ 6. RSI कमज़ोर (45-)"
+  },
   "trades": [],
-  "signals_log": [],
-  "audit_done": true
+  "signals_log": [
+    {
+      "time": "09:04 PM",
+      "dir": "SELL",
+      "matched": "✅ 1. VWAP + 20-EMA के नीचे\n✅ 2. 1-Hour Low ब्रेकआउट\n✅ 3. Volume विस्फोट (1.5x+)\n✅ 5. मज़बूत बॉडी कैंडल (60%+)\n✅ 6. RSI कमज़ोर (45-)"
+    }
+  ],
+  "audit_done": false
 }
