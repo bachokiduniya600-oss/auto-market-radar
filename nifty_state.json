@@ -1,6 +1,13 @@
 {
-  "date": "2026-12-30",
-  "active_trade": null,
+  "date": "2026-12-31",
+  "active_trade": {
+    "time": "01:13 PM",
+    "dir": "BUY CALL",
+    "entry": 25241.7,
+    "sl": 25206.7,
+    "target": 25301.7,
+    "matched_formulas": "✅ 1. 20-EMA के ऊपर मज़बूत क्लोज़\n✅ 2. Opening Range (9:45) High ब्रेक\n✅ 3. आज का Day High टूटा\n✅ 6. RSI तेज़ (58+)\n✅ 7. India VIX शांत/गिरता हुआ"
+  },
   "trades": [],
-  "audit_done": true
+  "audit_done": false
 }
